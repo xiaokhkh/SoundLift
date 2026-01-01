@@ -1,0 +1,15 @@
+.DS_Store
+DerivedData/
+*.xcuserstate
+*.xccheckout
+*.xcuserdata
+*.xcscmblueprint
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.ipa
+*.dSYM.zip
+*.dSYM

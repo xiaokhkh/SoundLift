@@ -1,0 +1,35 @@
+name: SoundLift
+options:
+  bundleIdPrefix: com.example
+settings:
+  base:
+    IPHONEOS_DEPLOYMENT_TARGET: 17.0
+targets:
+  SoundLift:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - SoundLift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.SoundLift
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: SoundLift/Info.plist
+      properties:
+        CFBundleDisplayName: SoundLift
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+          UISceneConfigurations:
+            UIWindowSceneSessionRoleApplication:
+              - UISceneConfigurationName: Default Configuration
+                UISceneDelegateClassName: ""
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
