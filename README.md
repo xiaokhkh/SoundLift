@@ -1,5 +1,7 @@
 # SoundLift
 
+[中文](README.zh.md)
+
 SoundLift is a lightweight iOS voice lift / PA prototype that captures the microphone and plays it back through a processed audio chain with low-latency buffering controls.
 
 ## Features

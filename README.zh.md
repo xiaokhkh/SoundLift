@@ -1,5 +1,7 @@
 # SoundLift
 
+[English](README.md)
+
 SoundLift 是一个轻量级的 iOS 语音扩声原型，采集麦克风并通过处理链路播放，同时提供低延迟缓冲控制。
 
 ## 功能
